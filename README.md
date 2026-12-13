@@ -1,11 +1,9 @@
-👋 Hi! My name is Gkcrafting (pronounced gk-crafting). I'm a self-taught programmer and graphic designer.
-I started my journey in programming at 11 years old with Python.
-I often do low-level programming and web development, and occasionally, electronics.
+Hi, I'm Glady.
 
-## Programming languages
-- C/C++
-- Python
-- Javascript
-- Arduino
+I build web apps, mostly with Vue, Nuxt and React, and I've made a few for companies.
+I've also written my own programming language, Eliz, with a compiler in C++ and LLVM,
+and I mess around with Arduino and ESP32 boards. I started programming with Python
+when I was 11.
 
-September 13, 2024
+Most of what I've made is in private repos, some of it under NDA, so there's more
+than what shows here. The rest is on my site: [gladykilekwa.com](https://gladykilekwa.com)
